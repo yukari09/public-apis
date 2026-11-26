@@ -3099,7 +3099,35 @@
   "plain_intro": "Alpha Vantage 提供股票、外汇、加密行情和技术指标接口。",
   "seo_title": "Alpha Vantage 免费 25 次/天够吗？指标与复权",
   "seo_description": "免费每天 25 次、每分钟 5 次。含 TIME_SERIES_DAILY、50 多个技术指标与复权处理的坑。",
-  "icon": "/icons/alpha-vantage.png"
+  "icon": "/icons/alpha-vantage.png",
+  "pricing_url": "https://www.alphavantage.co/premium/",
+  "pricing_checked_at": "2026-11-26",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "免费",
+    "quota": "25 requests/day",
+    "note": ""
+   },
+   {
+    "name": "75 requests/min",
+    "price": "$49.99/month",
+    "quota": "75 requests/min",
+    "note": ""
+   },
+   {
+    "name": "150 requests/min",
+    "price": "$99.99/month",
+    "quota": "150 requests/min",
+    "note": ""
+   },
+   {
+    "name": "300 requests/min",
+    "price": "$149.99/month",
+    "quota": "300 requests/min",
+    "note": ""
+   }
+  ]
  },
  {
   "slug": "finnhub",
@@ -3155,7 +3183,23 @@
   "plain_intro": "Finnhub 提供美股行情、公司资料、财报和新闻接口。",
   "seo_title": "Finnhub 免费 60 次/分？财报、新闻与 WebSocket",
   "seo_description": "免费每分钟 60 次。含 /quote、profile2、财报与新闻、WebSocket 实时成交与美股覆盖优势。",
-  "icon": "/icons/finnhub.png"
+  "icon": "/icons/finnhub.png",
+  "pricing_url": "https://finnhub.io/pricing",
+  "pricing_checked_at": "2026-11-26",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0/month",
+    "quota": "60 API calls/minute",
+    "note": "Personal Use. Terms apply"
+   },
+   {
+    "name": "All-In-One",
+    "price": "$3500/month",
+    "quota": "900 market API calls/minute · 300 fundamental API calls/minute",
+    "note": "Personal Use. Terms apply"
+   }
+  ]
  },
  {
   "slug": "twelve-data",
@@ -3212,7 +3256,38 @@
   "plain_intro": "Twelve Data 提供多市场行情、技术指标和基本面数据。",
   "seo_title": "Twelve Data 免费 800 次/天？多市场与指标",
   "seo_description": "免费每天 800 次、每分钟 8 次。含 time_series 多周期、100 多个指标与全球市场覆盖。",
-  "icon": "/icons/twelve-data.png"
+  "icon": "/icons/twelve-data.png",
+  "aliases": [
+   "十二数据"
+  ],
+  "pricing_url": "https://twelvedata.com/pricing",
+  "pricing_checked_at": "2026-11-26",
+  "plans": [
+   {
+    "name": "Basic",
+    "price": "$0",
+    "quota": "8 API credits/min · 800/day",
+    "note": ""
+   },
+   {
+    "name": "Grow",
+    "price": "$29/month",
+    "quota": "55 API credits/min",
+    "note": ""
+   },
+   {
+    "name": "Grow",
+    "price": "$49/month",
+    "quota": "144 API credits/min",
+    "note": ""
+   },
+   {
+    "name": "Grow",
+    "price": "$79/month",
+    "quota": "377 API credits/min",
+    "note": ""
+   }
+  ]
  },
  {
   "slug": "polygon-io",
@@ -3269,7 +3344,35 @@
   "plain_intro": "Polygon.io 提供股票、期权和外汇的行情与参考数据。",
   "seo_title": "Polygon 免费档延迟多久？5 次/分与付费档",
   "seo_description": "免费每分钟 5 次、数据延迟 15 分钟。含 aggregates K 线、期权链、WebSocket 与付费档差异。",
-  "icon": "/icons/polygon-io.png"
+  "icon": "/icons/polygon-io.png",
+  "pricing_url": "https://polygon.io/pricing",
+  "pricing_checked_at": "2026-11-26",
+  "plans": [
+   {
+    "name": "Stocks Basic",
+    "price": "$0/month",
+    "quota": "5 API Calls / Minute",
+    "note": "Individual use"
+   },
+   {
+    "name": "Stocks Starter",
+    "price": "$29/month",
+    "quota": "Unlimited API Calls",
+    "note": "Individual use"
+   },
+   {
+    "name": "Stocks Developer",
+    "price": "$79/month",
+    "quota": "Unlimited API Calls",
+    "note": "Individual use"
+   },
+   {
+    "name": "Stocks Advanced",
+    "price": "$199/month",
+    "quota": "Unlimited API Calls",
+    "note": "Individual use · Non-pros only"
+   }
+  ]
  },
  {
   "slug": "financial-modeling-prep",
@@ -3325,7 +3428,10 @@
   "plain_intro": "FMP 提供财务报表、比率、行情和公司资料接口。",
   "seo_title": "FMP 免费 250 次/天？三张报表与批量接口",
   "seo_description": "免费每天 250 次。含利润表、资产负债表、现金流、比率指标与一次取多公司的批量写法。",
-  "icon": "/icons/financial-modeling-prep.png"
+  "icon": "/icons/financial-modeling-prep.png",
+  "pricing_url": "https://site.financialmodelingprep.com/pricing",
+  "pricing_checked_at": "2026-11-26",
+  "plans": []
  },
  {
   "slug": "alpaca",
@@ -3382,7 +3488,10 @@
   "plain_intro": "写程序下单买卖美股，先用模拟盘跑策略，不用真钱。",
   "seo_title": "Alpaca 模拟盘怎么开？免费行情只有 IEX",
   "seo_description": "Paper 账户免费。含 paper 下单、持仓查询、IEX 行情的局限与实盘开户的合规要求。",
-  "icon": "/icons/alpaca.png"
+  "icon": "/icons/alpaca.png",
+  "pricing_url": "",
+  "pricing_checked_at": "2026-11-26",
+  "plans": []
  },
  {
   "slug": "fred",
@@ -3438,7 +3547,13 @@
   "plain_intro": "FRED 提供美国及国际经济指标的时间序列数据。",
   "seo_title": "FRED Key 怎么申请？80 万条指标与版权",
   "seo_description": "免费 Key、无硬配额。含 series observations、搜索、分类浏览与部分序列的商用限制。",
-  "icon": "/icons/fred.png"
+  "icon": "/icons/fred.png",
+  "pricing_url": "",
+  "pricing_checked_at": "2026-11-26",
+  "plans": [],
+  "aliases": [
+   "美联储经济数据"
+  ]
  },
  {
   "slug": "yahoo-finance",
@@ -3494,7 +3609,13 @@
   "plain_intro": "Yahoo Finance 提供行情、历史 K 线和证券搜索接口。",
   "seo_title": "Yahoo Finance 非官方接口还能用吗？crumb 与 UA",
   "seo_description": "免 Key 但非官方。含 chart 报价、search 找代码、quoteSummary 要 crumb 与 UA 的现状。",
-  "icon": "/icons/yahoo-finance.png"
+  "icon": "/icons/yahoo-finance.png",
+  "aliases": [
+   "雅虎财经"
+  ],
+  "pricing_url": "",
+  "pricing_checked_at": "2026-11-26",
+  "plans": []
  },
  {
   "slug": "coingecko",
@@ -3550,7 +3671,13 @@
   "plain_intro": "CoinGecko 提供加密币价格、市值、历史行情和交易所数据。",
   "seo_title": "CoinGecko Key 怎么申请？免费 30 次/分与 Demo 档",
   "seo_description": "公共档 30 次/分，注册 Demo Key 给 1 万次/月。含 simple/price、markets、历史走势与币种 ID 映射。",
-  "icon": "/icons/coingecko.png"
+  "icon": "/icons/coingecko.png",
+  "aliases": [
+   "币虎"
+  ],
+  "pricing_url": "https://www.coingecko.com/en/api/pricing",
+  "pricing_checked_at": "2026-11-26",
+  "plans": []
  },
  {
   "slug": "coincap-v3",
@@ -3598,7 +3725,35 @@
   "plain_intro": "CoinCap 提供加密资产价格、市值、成交量和历史数据。",
   "seo_title": "CoinCap v3 要 Key 吗？v2 下线与迁移",
   "seo_description": "v2 已停用，v3 需 Key。含 assets、markets、history 端点与老代码迁移要改的路径。",
-  "icon": "/icons/coincap-v3.png"
+  "icon": "/icons/coincap-v3.png",
+  "pricing_url": "https://pro.coincap.io/pricing",
+  "pricing_checked_at": "2026-11-26",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0/mo",
+    "quota": "500 credits/mo",
+    "note": ""
+   },
+   {
+    "name": "Builder",
+    "price": "$24/mo",
+    "quota": "50,000 credits/mo",
+    "note": ""
+   },
+   {
+    "name": "Growth",
+    "price": "$64/mo",
+    "quota": "450,000 credits/mo",
+    "note": ""
+   },
+   {
+    "name": "Professional",
+    "price": "$180/mo",
+    "quota": "1,500,000 credits/mo",
+    "note": ""
+   }
+  ]
  },
  {
   "slug": "coinmarketcap",
@@ -3655,7 +3810,35 @@
   "plain_intro": "CoinMarketCap 提供币种报价、市值排行和历史行情。",
   "seo_title": "CoinMarketCap 1 万 credits 怎么算？免费档字段",
   "seo_description": "免费每月 1 万 credits、按接口消耗不同。含 quotes/latest、listings、历史 OHLC 与嵌套字段解析。",
-  "icon": "/icons/coinmarketcap.png"
+  "icon": "/icons/coinmarketcap.png",
+  "pricing_url": "https://coinmarketcap.com/api/pricing/",
+  "pricing_checked_at": "2026-11-26",
+  "plans": [
+   {
+    "name": "Basic",
+    "price": "Free",
+    "quota": "15,000 credits/mo · 50 requests per minute",
+    "note": "Commercial use"
+   },
+   {
+    "name": "Builder",
+    "price": "$29/mo",
+    "quota": "150,000 credits/mo · 300 requests per minute",
+    "note": "Commercial use"
+   },
+   {
+    "name": "Startup",
+    "price": "$79/mo",
+    "quota": "450,000 credits/mo · 600 requests per minute",
+    "note": "Commercial use"
+   },
+   {
+    "name": "Growth",
+    "price": "$299/mo",
+    "quota": "2,000,000 credits/mo · 750 requests per minute",
+    "note": "Commercial use"
+   }
+  ]
  },
  {
   "slug": "binance-api",
@@ -3711,7 +3894,13 @@
   "plain_intro": "Binance API 提供现货行情、K 线、盘口和交易接口。",
   "seo_title": "Binance API 免 Key 能做什么？签名与 -1022 报错",
   "seo_description": "公共行情免 Key，下单要 HMAC 签名。含 ticker、klines、盘口与时间戳不同步导致的 -1022。",
-  "icon": "/icons/binance-api.png"
+  "icon": "/icons/binance-api.png",
+  "aliases": [
+   "币安"
+  ],
+  "pricing_url": "",
+  "pricing_checked_at": "2026-11-26",
+  "plans": []
  },
  {
   "slug": "kraken-api",
@@ -3768,7 +3957,13 @@
   "plain_intro": "Kraken API 提供现货行情、K 线、交易对和下单接口。",
   "seo_title": "Kraken 交易对为什么叫 XBTUSD？公共接口与签名",
   "seo_description": "公共行情免 Key。含 XBT 命名、Ticker/OHLC、AssetPairs 对照与私有接口的签名流程。",
-  "icon": "/icons/kraken-api.png"
+  "icon": "/icons/kraken-api.png",
+  "aliases": [
+   "海妖"
+  ],
+  "pricing_url": "",
+  "pricing_checked_at": "2026-11-26",
+  "plans": []
  },
  {
   "slug": "coinbase-api",
@@ -3824,7 +4019,10 @@
   "plain_intro": "Coinbase 提供价格查询与交易接口，交易需单独认证。",
   "seo_title": "Coinbase 两种 API 怎么选？Advanced Trade 与旧版",
   "seo_description": "公共价格免 Key。含 v2 prices、Exchange candles、Advanced Trade 鉴权与两套文档并存的坑。",
-  "icon": "/icons/coinbase-api.png"
+  "icon": "/icons/coinbase-api.png",
+  "pricing_url": "",
+  "pricing_checked_at": "2026-11-26",
+  "plans": []
  },
  {
   "slug": "cryptocompare",
@@ -3874,7 +4072,10 @@
   "plain_intro": "CryptoCompare 提供多币种价格、K 线、交易所和新闻数据。",
   "seo_title": "CryptoCompare 免费 10 万次/月？限流与历史",
   "seo_description": "免费每月 10 万次。含 price 多币换算、histoday/histohour、coinlist 与高频 429。",
-  "icon": "/icons/cryptocompare.png"
+  "icon": "/icons/cryptocompare.png",
+  "pricing_url": "https://min-api.cryptocompare.com/pricing",
+  "pricing_checked_at": "2026-11-26",
+  "plans": []
  },
  {
   "slug": "defillama",
@@ -3922,7 +4123,10 @@
   "plain_intro": "DefiLlama 提供 DeFi 协议与公链的 TVL、稳定币和收益池数据。",
   "seo_title": "DefiLlama 的 TVL 怎么查？协议、链与收益池",
   "seo_description": "免 Key、数据开源。含 /protocols、/protocol/{slug}、/v2/chains、稳定币与收益池。",
-  "icon": "/icons/defillama.png"
+  "icon": "/icons/defillama.png",
+  "pricing_url": "",
+  "pricing_checked_at": "2026-11-26",
+  "plans": []
  },
  {
   "slug": "etherscan",
@@ -3979,7 +4183,35 @@
   "plain_intro": "Etherscan 提供以太坊账户、交易、合约和 Gas 查询接口。",
   "seo_title": "Etherscan 免费 5 次/秒？v2 迁移与多链",
   "seo_description": "免费每秒 5 次、每天 10 万次。含账户、合约 ABI、交易回执、Gas 与 v2 统一路径。",
-  "icon": "/icons/etherscan.png"
+  "icon": "/icons/etherscan.png",
+  "pricing_url": "https://etherscan.io/api/pricing",
+  "pricing_checked_at": "2026-11-26",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "quota": "3 calls/second · 100,000 API calls/day",
+    "note": "Personal & Research use"
+   },
+   {
+    "name": "Lite",
+    "price": "$49/mo",
+    "quota": "5 calls/second · 100,000 API calls/day",
+    "note": "Personal & Research use"
+   },
+   {
+    "name": "Standard",
+    "price": "$199/mo",
+    "quota": "10 calls/second · 200,000 API calls/day",
+    "note": "Personal & Research use"
+   },
+   {
+    "name": "Advanced",
+    "price": "$299/mo",
+    "quota": "20 calls/second · 500,000 API calls/day",
+    "note": "Commercial Application use"
+   }
+  ]
  },
  {
   "slug": "frankfurter",
@@ -4030,7 +4262,10 @@
   "plain_intro": "Frankfurter（现迁至 api.frankfurter.dev）提供基于欧洲央行数据的汇率与历史汇率查询。",
   "seo_title": "Frankfurter 汇率从哪来？欧央行日更与历史",
   "seo_description": "数据来自欧洲央行、每日更新。含 latest、历史日期、时间序列与 30 多种货币。",
-  "icon": "/icons/frankfurter.png"
+  "icon": "/icons/frankfurter.png",
+  "pricing_url": "",
+  "pricing_checked_at": "2026-11-26",
+  "plans": []
  },
  {
   "slug": "exchangerate-api",
@@ -4082,7 +4317,29 @@
   "plain_intro": "ExchangeRate-API 提供 160 多种货币的汇率与历史汇率。",
   "seo_title": "ExchangeRate-API 免费 1500 次/月？币种与历史",
   "seo_description": "免费每月 1500 次、每日更新。含 latest、pair、history 与 160 多种货币代码。",
-  "icon": "/icons/exchangerate-api.png"
+  "icon": "/icons/exchangerate-api.png",
+  "pricing_url": "https://www.exchangerate-api.com/#pricing",
+  "pricing_checked_at": "2026-11-26",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0/mo",
+    "quota": "1.5K API Requests p/m · Updates Once Per Day",
+    "note": ""
+   },
+   {
+    "name": "Pro",
+    "price": "$10/mo",
+    "quota": "30k API Requests p/m · Updates Every 60 Minutes",
+    "note": ""
+   },
+   {
+    "name": "Business",
+    "price": "$30/mo",
+    "quota": "125k API Requests p/m · Updates Every 5 Minutes",
+    "note": ""
+   }
+  ]
  },
  {
   "slug": "data-gov",

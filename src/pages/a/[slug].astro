@@ -32,6 +32,7 @@ const auth = authLabel(api);
 const introHtml = marked.parse(api.intro, { async: false });
 const intentTags = api.intent_tags ?? [];
 const faq = api.faq ?? [];
+const hasPlanNotes = api.plans?.some((plan) => plan.note?.trim()) ?? false;
 const title = `${api.seo_title ?? `${api.name} 免费额度、认证方式与调用示例`} · 免费 API 中文索引`;
 const description = api.seo_description ?? `${api.name}：${api.plain_intro} ${api.free_tier}，${auth}。附 curl 示例与实测状态。`;
 const canonicalPath = `/a/${api.slug}/`;
@@ -104,6 +105,9 @@ const jsonLd = [applicationJsonLd, breadcrumbJsonLd(crumbs), faqJsonLd].filter(B
       </div>
       <p class="detail-desc">{api.description_zh}</p>
       <p class="detail-lead">{api.plain_intro}</p>
+      {api.aliases?.length > 0 && (
+        <p class="detail-alias">又名：{api.aliases.join('、')}</p>
+      )}
     </header>
 
     <div class="detail-body">
@@ -135,6 +139,48 @@ const jsonLd = [applicationJsonLd, breadcrumbJsonLd(crumbs), faqJsonLd].filter(B
             </dl>
           </div>
         </section>
+
+        {Array.isArray(api.plans) && (
+          <section class="detail-section" aria-labelledby="pricing-title">
+            <h2 id="pricing-title">收费标准</h2>
+            {api.plans.length > 0 ? (
+              <>
+                <table class="price-table">
+                  <thead>
+                    <tr>
+                      <th>档位</th>
+                      <th>价格</th>
+                      <th>限额</th>
+                      {hasPlanNotes && <th>备注</th>}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {api.plans.map((plan) => (
+                      <tr>
+                        <td>{plan.name}</td>
+                        <td>{plan.price}</td>
+                        <td>{plan.quota}</td>
+                        {hasPlanNotes && <td>{plan.note}</td>}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+                <p class="mt-2 text-[12px] font-medium text-muted">
+                  价格以 <a href={api.pricing_url} target="_blank" rel="noopener">官网定价页</a> 为准，抓取于 {api.pricing_checked_at}。
+                </p>
+              </>
+            ) : (
+              <p class="mt-3 text-[14px] font-medium leading-[1.7] text-ink">
+                官网未公开定价；免费额度：{api.free_tier}。
+                {api.pricing_url && (
+                  <>
+                    {' '}查看 <a href={api.pricing_url} target="_blank" rel="noopener">官网定价页</a>。
+                  </>
+                )}
+              </p>
+            )}
+          </section>
+        )}
 
         {!api.intro.includes('## 主要能力') && (
           <section class="detail-section" aria-labelledby="capabilities-title">

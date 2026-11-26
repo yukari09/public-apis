@@ -28,3 +28,4 @@ data/probe-*.json
 
 # 内部交接单，不提交
 CODEX-BRIEF.md
+BRIEF-*.md
